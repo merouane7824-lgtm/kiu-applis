@@ -1,4 +1,4 @@
-KIU — Mes cours : 10 applis de révision (thème KIU)
+KIU — Mes cours : 11 applis de révision (thème KIU)
 ====================================================
 
 Contenu du dossier
@@ -13,6 +13,7 @@ Contenu du dossier
 - tajwid-KIU/ ........... Le Tajwîd (S2)
 - langue-arabe-KIU/ ..... La Langue arabe (S2 · S3)
 - histoire-KIU/ ......... L'Histoire islamique (S1 · S3)
+- education-religieuse-KIU/  L'Éducation religieuse (S4)
 
 Chaque appli contient : index.html, fonts.css, manifest.webmanifest, sw.js et ses icônes.
 Elle fonctionne hors ligne et s'installe sur l'écran d'accueil (comme « La Sîrah médinoise »).

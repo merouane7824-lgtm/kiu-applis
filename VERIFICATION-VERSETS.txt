@@ -68,3 +68,40 @@ NON MODIFIÉ (volontairement)
 
 Mise à jour : le cache hors-ligne passe en v2, les applis déjà installées
 se mettent à jour à la prochaine ouverture en ligne.
+
+
+AJOUT — L'Éducation religieuse (S4) — 18 décembre 2026
+=======================================================
+
+SOURCES
+- Diaporamas « L'éducation islamique », cours 1 à 18 (Tarbya-2 à 18 + PDF combiné) ;
+  polycopié du professeur pour le cours 19 ; livre « ‘Ashr rakâ'iz fî tarbiyat al-abnâ' »
+  de Shaykh ‘Abd ar-Razzâq al-Badr (fiches « Lecture »).
+
+CONTRÔLES
+- 58 blocs « Qur'ân » : texte arabe comparé mot à mot au mushaf (texte uthmani),
+  référence (sourate : verset) vérifiée pour chaque fragment → 0 écart.
+- 55 citations françaises de versets confrontées à la traduction de Hamidullah du
+  verset cité → 0 référence incohérente.
+- 310 QCM : bonne réponse présente, 4 options distinctes, aucune question en double ;
+  les 14 thèmes et l'examen joués de bout en bout dans un navigateur.
+- 44 fiches, 44 schémas (219 branches), 222 flashcards, 214 termes du lexique :
+  liens internes, boutons Précédent/Suivant, recherche, mode sombre → 0 erreur JavaScript.
+- Relecture complète du texte français (orthographe, accords, guillemets imbriqués).
+
+POINTS DU SUPPORT RECTIFIÉS DANS L'APPLI (signalés aussi dans les fiches)
+- As-Sâffât 101 : « فَبَشَّرْنَاهُ بِغُلَامٍ حَلِيمٍ » (le support écrit « وبشرناهم »).
+- Al-Fajr 22 : « وَالْمَلَكُ صَفًّا صَفًّا » (le support écrit « والكلك »).
+- « Rechercher la science est une obligation… » : Ibn Mâjah (le support indique Muslim).
+- « Ce que les musulmans jugent bon… » : parole d'Ibn Mas‘ûd (Ahmad), non un hadith.
+- « …et tout égarement est en Enfer » : ajout rapporté par an-Nasâ'î.
+- Jahm ibn Safwân mort en 128 H (support : 821) ; al-Ash‘arî mort en 324 H (support : 423).
+- Coquilles arabes : « كرية » → « كفرية », « اللعان » → « العنان », « إغراق المنافذ » →
+  « إغلاق المنافذ », « هادم اللذات » → « هاذم اللذات », « على العبد » → « على العابد ».
+- Précision ajoutée : les ash‘arites affirment la vision d'Allah (« sans direction ») ;
+  c'est l'école mu‘tazilite qui la nie.
+
+PORTAIL
+- Carte 11 ajoutée ; compteur : 11 matières · 446 fiches · 4 497 QCM.
+- Coquille corrigée au pied de page : « accroît ma science » → « accrois ma science ».
+- Cache hors-ligne du portail : kiu-portail-v2.

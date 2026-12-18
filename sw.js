@@ -1,8 +1,8 @@
 /* Service worker — Portail KIU
    Mise à jour : remplace index.html sur GitHub puis augmente le numéro
-   de version ci-dessous (kiu-portail-v1 → kiu-portail-v2…). */
+   de version ci-dessous (kiu-portail-v2 → kiu-portail-v3…). */
 const PREFIX = 'kiu-portail-';
-const CACHE = PREFIX + 'v1';
+const CACHE = PREFIX + 'v2';
 const ASSETS = ['./', './index.html', './fonts.css', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

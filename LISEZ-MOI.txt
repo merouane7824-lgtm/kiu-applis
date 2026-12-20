@@ -11,7 +11,7 @@ Contenu du dossier
 - sirah-KIU/ ............ La Sîrah (S1 · S2)
 - tafsir-ouloum-quran-KIU/  Tafsir & Ouloum al-Qur'an (S2 · S3)
 - tajwid-KIU/ ........... Le Tajwîd (S2)
-- langue-arabe-KIU/ ..... La Langue arabe (S2 · S3)
+- langue-arabe-KIU/ ..... La Langue arabe (S1 · S2 · S3 · S4)
 - histoire-KIU/ ......... L'Histoire islamique (S1 · S3)
 - education-religieuse-KIU/  L'Éducation religieuse (S4)
 

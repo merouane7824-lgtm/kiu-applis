@@ -3553,6 +3553,7 @@ window.addEventListener('hashchange', render);
 
 function topbar(o){
   return `<div class="topbar ${o.acc||''}"><div class="topbar-in">
+    ${o.portal ? `<a class="iconbtn" href="../index.html" aria-label="Toutes mes matières KIU" title="Toutes mes matières KIU">${I.back}</a>` : ''}
     ${o.back ? `<button class="iconbtn" data-go="${o.back}" aria-label="Retour">${I.back}</button>` : `<button class="iconbtn" data-act="settings" aria-label="Réglages">${I.gear}</button>`}
     <div class="tb-title"><b>${o.title}</b>${o.sub ? `<small>${o.sub}</small>` : ''}</div>
     ${o.right || `<span class="tb-ar">${o.ar||'العَرَبِيَّة'}</span><button class="iconbtn" data-go="#/search" aria-label="Rechercher">${I.search}</button>`}
@@ -3610,7 +3611,7 @@ function viewHome(){
   const totalLessons = SEMS.reduce((a,s) => a + semProgress(s).n, 0);
   const doneLessons = SEMS.reduce((a,s) => a + semProgress(s).d, 0);
   const acc = accuracy();
-  return `${topbar({title:'Arabe · KIU', sub:'Ton parcours S1 → S4'})}
+  return `${topbar({title:'Arabe · KIU', sub:'Ton parcours S1 → S4', portal:true})}
   <div class="wrap screen">
     <div class="hero">
       <div class="bism">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</div>

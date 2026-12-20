@@ -2,7 +2,7 @@
    Pour publier une mise à jour : remplace index.html sur GitHub
    puis augmente le numéro de version ci-dessous (v3 → v4…). */
 const PREFIX = 'kiu-langue-arabe-';
-const VERSION = PREFIX + 'v4';
+const VERSION = PREFIX + 'v5';
 const ASSETS = [
   './', './index.html', './fonts.css', './manifest.webmanifest',
   './apple-touch-icon.png', './icon-192.png', './icon-512.png',
